@@ -1,5 +1,5 @@
 /** Free access key from web3forms.com (it is emailed to you). Set NEXT_PUBLIC_WEB3FORMS_KEY, or paste it between the quotes. */
-export const WEB3FORMS_KEY = 09c1bd2f-d708-40d4-bd24-2a63c1ae60d7 ?? "";
+export const WEB3FORMS_KEY = "09c1bd2f-d708-40d4-bd24-2a63c1ae60d7" ?? "";
 
 export const PHONE = "8005521088";
 export const PHONE_INTL = "918005521088";
